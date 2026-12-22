@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T02:36:02.978Z",
+  "items": [
+    {
+      "id": "github:NVIDIA/NOCA",
+      "source": "github",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "language": "Python",
+      "topics": [],
+      "total": 6481,
+      "delta": 3282,
+      "hot": true,
+      "isNew": false,
+      "publishedAt": "2026-07-21T22:04:12Z",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+    },
+    {
+      "id": "github:Leonxlnx/cinetic",
+      "source": "github",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "total": 9053,
+      "delta": 1926,
+      "hot": true,
+      "isNew": false,
+      "publishedAt": "2026-09-28T22:57:22Z",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+      "id": "github:debpalash/VoiceStudio",
+      "source": "github",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "total": 133263,
+      "delta": 1640,
+      "hot": true,
+      "isNew": false,
+      "publishedAt": "2026-04-09T21:40:26Z",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+    },
+    {
+      "id": "zenn:709858",
+      "source": "zenn",
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "author": "Yuku Kotani",
+      "emoji": "🪬",
+      "topics": [
+        "ai"
+      ],
+      "total": 76,
+      "delta": 76,
+      "hot": true,
+      "isNew": true,
+      "publishedAt": "2026-12-21T11:19:13.550+09:00"
+    },
+    {
+      "id": "github:openhackai/OpenHack",
+      "source": "github",
+      "title": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "total": 4170,
+      "delta": 1134,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-05-23T06:52:21Z",
+      "description": "The #1 Open Source Pentest Harness"
+    },
+    {
+      "id": "zenn:717752",
+      "source": "zenn",
+      "title": "プロダクトエンジニアは、どこまで仕様を決めていいのか",
+      "url": "https://zenn.dev/moshjp/articles/588e00d307a531",
+      "author": "liao",
+      "emoji": "🧭",
+      "topics": [
+        "ai"
+      ],
+      "total": 24,
+      "delta": 24,
+      "hot": false,
+      "isNew": true,
+      "publishedAt": "2026-12-21T11:32:27.901+09:00"
+    },
+    {
+      "id": "github:p-e-w/heretic",
+      "source": "github",
+      "title": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "anti-censorship",
+        "anticensorship",
+        "censorship",
+        "censorship-resistance",
+        "llm",
+        "transformer"
+      ],
+      "total": 49527,
+      "delta": 894,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2025-09-21T05:46:16Z",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+    },
+    {
+      "id": "zenn:712858",
+      "source": "zenn",
+      "title": "GitHub Copilotの使い⽅を変えるだけで、利用コストはどこまで抑えられるのか︖",
+      "url": "https://zenn.dev/nttdata_tech/articles/26e17dbaaa6202",
+      "author": "gobara",
+      "emoji": "💸",
+      "topics": [
+        "gemini"
+      ],
+      "total": 17,
+      "delta": 17,
+      "hot": false,
+      "isNew": true,
+      "publishedAt": "2026-12-21T10:18:11.898+09:00"
+    },
+    {
+      "id": "github:fastrepl/anarlog",
+      "source": "github",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "language": "Rust",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "total": 12619,
+      "delta": 793,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2024-12-09T02:51:21Z",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+    },
+    {
+      "id": "zenn:715290",
+      "source": "zenn",
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "author": "choimake",
+      "emoji": "🧠",
+      "topics": [
+        "ai"
+      ],
+      "total": 106,
+      "delta": 16,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-18T13:25:45.585+09:00"
+    },
+    {
+      "id": "github:immich-app/immich",
+      "source": "github",
+      "title": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "language": "TypeScript",
+      "topics": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "typescript",
+        "videos"
+      ],
+      "total": 123450,
+      "delta": 758,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2022-02-03T15:56:27Z",
+      "description": "High performance self-hosted photo and video management solution."
+    },
+    {
+      "id": "zenn:710192",
+      "source": "zenn",
+      "title": "複数プロジェクトを並行で回すときに意識していたこと",
+      "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+      "author": "imue",
+      "emoji": "🏃",
+      "topics": [
+        "ai",
+        "claude"
+      ],
+      "total": 32,
+      "delta": 16,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-19T20:41:33.052+09:00"
+    },
+    {
+      "id": "github:sickn33/agentic-awesome-skills",
+      "source": "github",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "total": 53493,
+      "delta": 753,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-01-14T17:48:09Z",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    },
+    {
+      "id": "zenn:702469",
+      "source": "zenn",
+      "title": "業務フロー図が読まれないので、ずんだもんで業務解説動画を作ってみた",
+      "url": "https://zenn.dev/levtech/articles/294c3a184ac5b0",
+      "author": "smmr",
+      "emoji": "🎬",
+      "topics": [
+        "ai",
+        "claudecode"
+      ],
+      "total": 19,
+      "delta": 16,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-20T12:00:07.231+09:00"
+    },
+    {
+      "id": "github:NVIDIA/garak",
+      "source": "github",
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "total": 11962,
+      "delta": 678,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2023-05-10T18:52:16Z",
+      "description": "the LLM vulnerability scanner"
+    },
+    {
+      "id": "zenn:714152",
+      "source": "zenn",
+      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "author": "Yuto Nagayama",
+      "emoji": "🪇",
+      "topics": [
+        "gemini"
+      ],
+      "total": 44,
+      "delta": 13,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-18T16:34:18.655+09:00"
+    },
+    {
+      "id": "github:affaan-m/ECC",
+      "source": "github",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "total": 326361,
+      "delta": 616,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-01-18T00:51:51Z",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+    },
+    {
+      "id": "zenn:716180",
+      "source": "zenn",
+      "title": "MetaのMuse Glimmer 1.5をRTX PRO 6000で動かしてみた",
+      "url": "https://zenn.dev/neoai/articles/0f11b8e0eadbb5",
+      "author": "Masaki Otsuki",
+      "emoji": "📊",
+      "topics": [
+        "llm",
+        "生成ai"
+      ],
+      "total": 34,
+      "delta": 13,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-20T02:09:42.829+09:00"
+    },
+    {
+      "id": "zenn:717029",
+      "source": "zenn",
+      "title": "スマートグラスを仕事の補助とAIエージェントの入出力装置にする",
+      "url": "https://zenn.dev/junkl/articles/8ec8613fe0d6d0",
+      "author": "Junkl",
+      "emoji": "👓",
+      "topics": [
+        "claude"
+      ],
+      "total": 16,
+      "delta": 12,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-20T19:11:56.530+09:00"
+    },
+    {
+      "id": "zenn:717581",
+      "source": "zenn",
+      "title": "AIと始めるギャルマインドコーチング🤟",
+      "url": "https://zenn.dev/wisevine/articles/674c91d8c8a808",
+      "author": "manners",
+      "emoji": "💅",
+      "topics": [
+        "ai",
+        "claude"
+      ],
+      "total": 12,
+      "delta": 12,
+      "hot": false,
+      "isNew": true,
+      "publishedAt": "2026-12-21T10:11:27.975+09:00"
+    }
+  ],
+  "errors": []
+}
