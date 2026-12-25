@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T01:09:22.529Z",
+  "items": [
+    {
+      "id": "github:stablyai/orca",
+      "source": "github",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "total": 210820,
+      "delta": 3035,
+      "hot": true,
+      "isNew": false,
+      "publishedAt": "2026-03-17T03:28:57Z",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "id": "github:RxinnotRstar/Rxinns-video-museum",
+      "source": "github",
+      "title": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "language": "JavaScript",
+      "topics": [
+        "bilibili",
+        "collection",
+        "video"
+      ],
+      "total": 4113,
+      "delta": 1935,
+      "hot": true,
+      "isNew": false,
+      "publishedAt": "2021-05-20T17:31:25Z",
+      "description": "收录某些奇怪的视频。"
+    },
+    {
+      "id": "github:NVIDIA/NOCA",
+      "source": "github",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "language": "Python",
+      "topics": [],
+      "total": 12317,
+      "delta": 1669,
+      "hot": true,
+      "isNew": false,
+      "publishedAt": "2026-07-21T22:04:12Z",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+    },
+    {
+      "id": "zenn:720342",
+      "source": "zenn",
+      "title": "なぜ正本という表現は好ましくないか",
+      "url": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
+      "author": "Atsushi Nakamura",
+      "emoji": "🏷️",
+      "topics": [
+        "生成ai"
+      ],
+      "total": 94,
+      "delta": 94,
+      "hot": true,
+      "isNew": true,
+      "publishedAt": "2026-12-24T05:57:38.299+09:00"
+    },
+    {
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "github",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "total": 170053,
+      "delta": 1251,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2025-11-30T11:36:31Z",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "id": "zenn:714734",
+      "source": "zenn",
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "author": "ukita",
+      "emoji": "😽",
+      "topics": [
+        "llm"
+      ],
+      "total": 50,
+      "delta": 45,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-24T00:00:06.502+09:00"
+    },
+    {
+      "id": "github:pingdotgg/t3code",
+      "source": "github",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "total": 111019,
+      "delta": 1051,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-02-08T23:46:22Z",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "id": "zenn:717894",
+      "source": "zenn",
+      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+      "author": "takubii",
+      "emoji": "⏩",
+      "topics": [
+        "frontend"
+      ],
+      "total": 42,
+      "delta": 27,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-23T18:00:08.107+09:00"
+    },
+    {
+      "id": "github:kalil0321/reverse-api-engineer",
+      "source": "github",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "topics": [],
+      "total": 10014,
+      "delta": 986,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2025-12-23T14:04:45Z",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "id": "zenn:719455",
+      "source": "zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "author": "ザザ",
+      "emoji": "🖥️",
+      "topics": [
+        "ai"
+      ],
+      "total": 27,
+      "delta": 27,
+      "hot": false,
+      "isNew": true,
+      "publishedAt": "2026-12-24T11:23:26.127+09:00"
+    },
+    {
+      "id": "github:google-gemini/demolab",
+      "source": "github",
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "language": "JavaScript",
+      "topics": [],
+      "total": 9401,
+      "delta": 560,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-10-20T10:05:59Z",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+      "id": "zenn:719208",
+      "source": "zenn",
+      "title": "その処理 wasm で書く？ JS で書く？",
+      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
+      "author": "Godai Hori",
+      "emoji": "⚖️",
+      "topics": [
+        "typescript",
+        "javascript"
+      ],
+      "total": 61,
+      "delta": 24,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-23T16:14:35.513+09:00"
+    },
+    {
+      "id": "github:affaan-m/ECC",
+      "source": "github",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "total": 328157,
+      "delta": 530,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-01-18T00:51:51Z",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+    },
+    {
+      "id": "zenn:719727",
+      "source": "zenn",
+      "title": "平成元年にGitHubを作るなら",
+      "url": "https://zenn.dev/bocek/articles/f2027ee0391340",
+      "author": "OhVIton",
+      "emoji": "☎️",
+      "topics": [
+        "claudecode"
+      ],
+      "total": 21,
+      "delta": 21,
+      "hot": false,
+      "isNew": true,
+      "publishedAt": "2026-12-24T11:12:11.817+09:00"
+    },
+    {
+      "id": "github:hacksider/Deep-Live-Cam",
+      "source": "github",
+      "title": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-deep-fake",
+        "ai-face",
+        "ai-webcam",
+        "artificial-intelligence",
+        "deep-fake",
+        "deepfake",
+        "deepfake-webcam",
+        "faceswap",
+        "fake-webcam",
+        "gan",
+        "real-time-deepfake",
+        "realtime",
+        "realtime-deepfake",
+        "realtime-face-changer",
+        "video-deepfake",
+        "webcam",
+        "webcamera"
+      ],
+      "total": 101913,
+      "delta": 450,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2023-09-24T13:19:31Z",
+      "description": "real time face swap and one-click video deepfake with only a single image"
+    },
+    {
+      "id": "zenn:713147",
+      "source": "zenn",
+      "title": "「検索するRAG」から「考えるRAG」へ。AI情報検索の新常識、PageIndexの実力とは？",
+      "url": "https://zenn.dev/nttdata_tech/articles/41a2b341ee419d",
+      "author": "yasu",
+      "emoji": "🦔",
+      "topics": [
+        "llm",
+        "生成ai",
+        "rag"
+      ],
+      "total": 16,
+      "delta": 16,
+      "hot": false,
+      "isNew": true,
+      "publishedAt": "2026-12-24T11:14:52.639+09:00"
+    },
+    {
+      "id": "github:alibaba/open-code-review",
+      "source": "github",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "total": 60853,
+      "delta": 444,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-05-18T02:16:36Z",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+    },
+    {
+      "id": "zenn:717933",
+      "source": "zenn",
+      "title": "保育士バンク！の2026年 ── プロダクトのMCPを導入して施策の進め方がどう変わったか",
+      "url": "https://zenn.dev/nextbeat/articles/3f4a54f4e45088",
+      "author": "ふ",
+      "emoji": "🎄",
+      "topics": [
+        "claude",
+        "mcp"
+      ],
+      "total": 16,
+      "delta": 16,
+      "hot": false,
+      "isNew": true,
+      "publishedAt": "2026-12-24T10:29:00.926+09:00"
+    },
+    {
+      "id": "zenn:719656",
+      "source": "zenn",
+      "title": "AI時代のテスト戦略：Playwright × Claude Code で E2E を厚めに整備する",
+      "url": "https://zenn.dev/mediba/articles/0bf19a4a4ec843",
+      "author": "ki",
+      "emoji": "⏳",
+      "topics": [
+        "claude"
+      ],
+      "total": 15,
+      "delta": 15,
+      "hot": false,
+      "isNew": false,
+      "publishedAt": "2026-12-23T17:50:13.119+09:00"
+    },
+    {
+      "id": "zenn:718389",
+      "source": "zenn",
+      "title": "入口は広く、出口は狭く。AWS Quick で作る業務部門の AI 基盤",
+      "url": "https://zenn.dev/levtech/articles/9dba34d3eeaba3",
+      "author": "yama",
+      "emoji": "🎄",
+      "topics": [
+        "ai"
+      ],
+      "total": 14,
+      "delta": 14,
+      "hot": false,
+      "isNew": true,
+      "publishedAt": "2026-12-24T12:00:08.752+09:00"
+    }
+  ],
+  "errors": []
+}
